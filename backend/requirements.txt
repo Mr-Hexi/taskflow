@@ -1,0 +1,8 @@
+pwdlib[argon2]==0.4.2
+fastapi[standard]
+sqlalchemy 
+alembic 
+pydantic-settings 
+pytest 
+ruff
+
